@@ -13,7 +13,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        System.out.println("--- Testing dateIsBefore Method ---");
+        System.out.println("Testing dateIsBefore Method");
 
    
         boolean result1 = dateIsBefore(6, 3, 9, 20);
@@ -31,6 +31,6 @@ public class Main {
         boolean result4 = dateIsBefore(8, 15, 8, 16);
         System.out.println("dateIsBefore(8, 15, 8, 16): " + result4 + " (Expected: true)");
         
-        System.out.println("-----------------------------------");
+        System.out.println("");
     }
 }
